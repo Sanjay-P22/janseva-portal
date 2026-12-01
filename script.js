@@ -1,23 +1,34 @@
-```javascript
 const stateSelect = document.getElementById("state");
 const rationLink = document.getElementById("rationLink");
 
-stateSelect.addEventListener("change", () => {
-    rationLink.href = stateSelect.value;
+// Ration card state selection
+if (stateSelect && rationLink) {
 
-    rationLink.textContent = stateSelect.value.includes("nfsa.gov.in")
-        ? "Open NFSA state directory ↗"
-        : "Open state portal ↗";
-});
+    stateSelect.addEventListener("change", function () {
 
-rationLink.addEventListener("click", (event) => {
-    const url = rationLink.href;
+        const selectedUrl = stateSelect.value;
 
-    if (!url || url === window.location.href) {
-        event.preventDefault();
-        alert("Please select a state first.");
-    }
-});
+        rationLink.href = selectedUrl;
 
-document.getElementById("year").textContent = new Date().getFullYear();
-```
+        if (selectedUrl.includes("nfsa.gov.in")) {
+
+            rationLink.textContent =
+                "Find Your State Food Portal ↗";
+
+        } else {
+
+            rationLink.textContent =
+                "Open Karnataka Ration Services ↗";
+
+        }
+
+    });
+
+}
+
+// Automatic copyright year
+const yearElement = document.getElementById("year");
+
+if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
