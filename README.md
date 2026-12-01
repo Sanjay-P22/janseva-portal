@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # JanSeva — One-stop Government Services Guide
 
 A responsive, static website that gives the public a single starting point for official Aadhaar, PAN, Voter ID and Ration Card services in India.
@@ -55,3 +56,7 @@ JanSeva_OneStop_Portal/
 ├── README.md
 └── .nojekyll
 ```
+=======
+# janseva-portal
+One Stop Government Document Services Portal
+>>>>>>> f03a11584e32773977f7f5a57fa0a335512802fa
